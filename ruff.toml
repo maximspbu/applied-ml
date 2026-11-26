@@ -1,0 +1,9 @@
+line-length = 110
+src = ["hw1_finetuning", "hw2_crowd_aggregation"]
+extend-exclude = ["tools"]
+
+[lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+
+[lint.isort]
+known-first-party = ["crowd", "finetune", "tests"]

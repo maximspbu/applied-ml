@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+*.egg-info/
+
+# Data, checkpoints and experiment artifacts (not stored in git)
+data/
+checkpoints/
+*.pth
+*.pt
+*.safetensors
+runs/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Local helpers that build and check notebooks
+tools/
