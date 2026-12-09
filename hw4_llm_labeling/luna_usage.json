@@ -1,0 +1,25 @@
+{
+  "model": "gpt-6-luna",
+  "client": "Codex CLI 0.174.0",
+  "measurement_date": "2026-12-09",
+  "n_test": 45,
+  "correct": 45,
+  "wall_seconds": 11.23592329164967,
+  "usage": {
+    "input_tokens": 18353,
+    "cached_input_tokens": 11520,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 228,
+    "reasoning_output_tokens": 0
+  },
+  "uncached_input_tokens": 6833,
+  "rates_usd_per_million_standard": {
+    "input": "0.10",
+    "cached_input": "0.01",
+    "cache_write": "0.125",
+    "output": "0.50"
+  },
+  "estimated_api_usd": "0.0009125",
+  "estimated_api_usd_at_full_input_rate": "0.0019493",
+  "rate_source": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+}
