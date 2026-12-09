@@ -91,6 +91,7 @@ def train_model(
 ) -> tuple[TrainResult, nn.Module]:
     """Fine-tune a fresh pretrained model; by default on the labeled split."""
     indices = context.splits.labeled if train_indices is None else train_indices
+    torch.manual_seed(seed)
     model = create_model(timm_name, context.n_classes, context.image_size)
     result = train_stages(
         model,

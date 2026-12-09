@@ -84,10 +84,10 @@ def comparison_plot(summary: pd.DataFrame, order: Sequence[str]) -> None:
     fig, ax = plt.subplots(figsize=(11, 4.5))
     for i, architecture in enumerate(architectures):
         rows = stats[stats["architecture"] == architecture].set_index("experiment").reindex(order)
-        ax.bar(x + i * width, rows["mean"], width, yerr=rows["std"].fillna(0), capsize=3, label=architecture)
+        error = rows["std"].fillna(0) if rows["std"].notna().any() else None
+        ax.bar(x + i * width, rows["mean"], width, yerr=error, capsize=3, label=architecture)
     ax.set_xticks(x + width * (len(architectures) - 1) / 2, order, rotation=10)
-    low = stats["mean"].min()
-    ax.set(ylim=(max(0.0, low - 0.03), 1.0), ylabel="test accuracy", title="Test accuracy by experiment")
+    ax.set(ylim=(0, 1), ylabel="test accuracy", title="Test accuracy by experiment")
     ax.legend()
     plt.tight_layout()
     plt.show()
