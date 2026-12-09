@@ -1,0 +1,5862 @@
+{
+  "started": "2026-12-09T12:38:09.454180+03:00",
+  "models": {
+    "0.5B": [
+      "mlx-community/Qwen2.5-0.5B-Instruct-4bit",
+      "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3"
+    ],
+    "3B": [
+      "mlx-community/Qwen2.5-3B-Instruct-4bit",
+      "4f83f8f146fdf28b512a06562b671d7af4fab457"
+    ]
+  },
+  "experiments": {
+    "ru_0.5B": {
+      "summary": {
+        "requests": 45,
+        "n": 45,
+        "correct": 0,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "invalid": 45,
+        "input_tokens": 9585,
+        "output_tokens": 1020,
+        "total_seconds": 158.0150299188681,
+        "median_request_seconds": 3.456755999941379,
+        "p95_request_seconds": 5.514521841425449,
+        "seconds_per_label": 3.51144510930818
+      },
+      "requests": [
+        {
+          "ids": [
+            "te19"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Заказ оставлю, привезите к другому подъезду.",
+            "input_tokens": 216,
+            "output_tokens": 22,
+            "seconds": 2.392902917228639
+          },
+          "elapsed": 2.3930916250683367
+        },
+        {
+          "ids": [
+            "te22"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Профиль, верный телефон, доставка оформлена на старый.",
+            "input_tokens": 213,
+            "output_tokens": 21,
+            "seconds": 3.458444958087057
+          },
+          "elapsed": 3.458495667204261
+        },
+        {
+          "ids": [
+            "te37"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Пользовательский интерфейс\nLabel: Смена профиля и входа по-русски",
+            "input_tokens": 214,
+            "output_tokens": 27,
+            "seconds": 5.368550832848996
+          },
+          "elapsed": 5.368586374912411
+        },
+        {
+          "ids": [
+            "te11"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Приложение было оплачено и списано. Удалите один из оформленного заказа.",
+            "input_tokens": 217,
+            "output_tokens": 24,
+            "seconds": 4.040842500049621
+          },
+          "elapsed": 4.040896125137806
+        },
+        {
+          "ids": [
+            "te24"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order Refund\nLabel: Delivery Refund\nLabel: Return to Warehouse",
+            "input_tokens": 214,
+            "output_tokens": 18,
+            "seconds": 4.226209874730557
+          },
+          "elapsed": 4.226265875156969
+        },
+        {
+          "ids": [
+            "te10"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Отменить заказ по просьбе клиента",
+            "input_tokens": 213,
+            "output_tokens": 13,
+            "seconds": 2.9575675833038986
+          },
+          "elapsed": 2.95762408291921
+        },
+        {
+          "ids": [
+            "te29"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Неправильный товар, отсутствующий, неполный или неисправный товар.",
+            "input_tokens": 212,
+            "output_tokens": 27,
+            "seconds": 4.882736667059362
+          },
+          "elapsed": 4.882775959093124
+        },
+        {
+          "ids": [
+            "te33"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "На странице заказа стоит размер 42, а на бирке у полученной пары 40.",
+            "input_tokens": 214,
+            "output_tokens": 26,
+            "seconds": 3.5306797078810632
+          },
+          "elapsed": 3.5307175419293344
+        },
+        {
+          "ids": [
+            "te13"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Одежда целая, но не подошла по фасону.",
+            "input_tokens": 210,
+            "output_tokens": 20,
+            "seconds": 3.9335121251642704
+          },
+          "elapsed": 3.933559583965689
+        },
+        {
+          "ids": [
+            "te04"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Пожалуйста, выставьте корректный чек, в нём неверная сумма скидки.",
+            "input_tokens": 217,
+            "output_tokens": 29,
+            "seconds": 5.550959125161171
+          },
+          "elapsed": 5.551005708053708
+        },
+        {
+          "ids": [
+            "te34"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Неверный товар, отсутствующий, неполный или неисправный товар.",
+            "input_tokens": 211,
+            "output_tokens": 26,
+            "seconds": 4.967954750172794
+          },
+          "elapsed": 4.967993250116706
+        },
+        {
+          "ids": [
+            "te05"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Оплата и списание не совпадают.",
+            "input_tokens": 207,
+            "output_tokens": 14,
+            "seconds": 3.297935541253537
+          },
+          "elapsed": 3.2979658329859376
+        },
+        {
+          "ids": [
+            "te45"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Account: Проверьте аккаунт, если неявное имя не соответствует вашему имени.",
+            "input_tokens": 218,
+            "output_tokens": 26,
+            "seconds": 2.2686647502705455
+          },
+          "elapsed": 2.2687124577350914
+        },
+        {
+          "ids": [
+            "te25"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Согласование по уведомлению о приведении товара.",
+            "input_tokens": 208,
+            "output_tokens": 21,
+            "seconds": 1.9502874170430005
+          },
+          "elapsed": 1.9503144999034703
+        },
+        {
+          "ids": [
+            "te12"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order Refusal",
+            "input_tokens": 211,
+            "output_tokens": 6,
+            "seconds": 2.1153621249832213
+          },
+          "elapsed": 2.1153886672109365
+        },
+        {
+          "ids": [
+            "te32"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Поменяйте сломанную кофемолку на такую же исправную, деньги обратно не нужны.",
+            "input_tokens": 217,
+            "output_tokens": 29,
+            "seconds": 3.8647189582698047
+          },
+          "elapsed": 3.8647413328289986
+        },
+        {
+          "ids": [
+            "te27"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Статус «выдано» появился ночью, хотя я не забирал коробку.",
+            "input_tokens": 213,
+            "output_tokens": 25,
+            "seconds": 2.1533315829001367
+          },
+          "elapsed": 2.1533571658656
+        },
+        {
+          "ids": [
+            "te39"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Порадическая информация о проблеме при регистрации почты.",
+            "input_tokens": 206,
+            "output_tokens": 16,
+            "seconds": 1.6481814999133348
+          },
+          "elapsed": 1.6482086670584977
+        },
+        {
+          "ids": [
+            "te40"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Account: доступ к профилю или вход, регистрация или данные, сохранённые в профиле.",
+            "input_tokens": 212,
+            "output_tokens": 27,
+            "seconds": 2.1604937501251698
+          },
+          "elapsed": 2.160518666729331
+        },
+        {
+          "ids": [
+            "te30"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Память с 128 ГБ или 256 ГБ может быть полезной для большого объема данных и приложений.",
+            "input_tokens": 212,
+            "output_tokens": 33,
+            "seconds": 4.149657375179231
+          },
+          "elapsed": 4.149684249889106
+        },
+        {
+          "ids": [
+            "te14"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Отмена заказа по просьбе клиента по просьбе клиента.",
+            "input_tokens": 212,
+            "output_tokens": 21,
+            "seconds": 3.591876749880612
+          },
+          "elapsed": 3.591918250080198
+        },
+        {
+          "ids": [
+            "te26"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Chosen Category: Billing",
+            "input_tokens": 217,
+            "output_tokens": 8,
+            "seconds": 1.6657077088020742
+          },
+          "elapsed": 1.665737624745816
+        },
+        {
+          "ids": [
+            "te21"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Курьерская связь, Попытка повторной попытки звонка.",
+            "input_tokens": 220,
+            "output_tokens": 25,
+            "seconds": 3.503117416985333
+          },
+          "elapsed": 3.5031556668691337
+        },
+        {
+          "ids": [
+            "te23"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Сумма уже списана. Где сейчас мой заказ и кто его везёт?",
+            "input_tokens": 208,
+            "output_tokens": 22,
+            "seconds": 4.745587083976716
+          },
+          "elapsed": 4.745632416103035
+        },
+        {
+          "ids": [
+            "te31"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Пакет получил вовремя, но вместо двух упаковок внутри всего одна.",
+            "input_tokens": 211,
+            "output_tokens": 25,
+            "seconds": 4.817843500059098
+          },
+          "elapsed": 4.817916166968644
+        },
+        {
+          "ids": [
+            "te42"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Пользователь и аккаунт на покупках.",
+            "input_tokens": 209,
+            "output_tokens": 15,
+            "seconds": 2.9660619157366455
+          },
+          "elapsed": 2.966091416310519
+        },
+        {
+          "ids": [
+            "te01"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Проблемы с оплатой и доставкой пришели.",
+            "input_tokens": 215,
+            "output_tokens": 19,
+            "seconds": 1.9139560419134796
+          },
+          "elapsed": 1.913990874774754
+        },
+        {
+          "ids": [
+            "te20"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Срок хранения посылки закончится завтра. Можно продлить на два дня?",
+            "input_tokens": 211,
+            "output_tokens": 25,
+            "seconds": 3.4965686672367156
+          },
+          "elapsed": 3.496609583031386
+        },
+        {
+          "ids": [
+            "te17"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order Refund\nLabel: Order Refund Requested",
+            "input_tokens": 213,
+            "output_tokens": 14,
+            "seconds": 3.5778554156422615
+          },
+          "elapsed": 3.577904582954943
+        },
+        {
+          "ids": [
+            "te44"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Address verification required, please check the billing address.",
+            "input_tokens": 214,
+            "output_tokens": 13,
+            "seconds": 3.2034047907218337
+          },
+          "elapsed": 3.2034391667693853
+        },
+        {
+          "ids": [
+            "te38"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Account: Просмотр профиля или регистрация.",
+            "input_tokens": 214,
+            "output_tokens": 15,
+            "seconds": 3.3553237090818584
+          },
+          "elapsed": 3.3553550001233816
+        },
+        {
+          "ids": [
+            "te36"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Присланный товар с истёкшим сроком годности.",
+            "input_tokens": 219,
+            "output_tokens": 19,
+            "seconds": 3.7779019591398537
+          },
+          "elapsed": 3.777950332965702
+        },
+        {
+          "ids": [
+            "te43"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Позволяет отвязать старый способ входа.",
+            "input_tokens": 213,
+            "output_tokens": 16,
+            "seconds": 3.434040416032076
+          },
+          "elapsed": 3.4340882091782987
+        },
+        {
+          "ids": [
+            "te03"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Заказ вернул, магазин принял его позавчера. Когда ждать зачисления?",
+            "input_tokens": 214,
+            "output_tokens": 28,
+            "seconds": 5.0093111246824265
+          },
+          "elapsed": 5.009351917076856
+        },
+        {
+          "ids": [
+            "te28"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Проверьте наличие экрана и монитора.",
+            "input_tokens": 210,
+            "output_tokens": 15,
+            "seconds": 3.4566895831376314
+          },
+          "elapsed": 3.456755999941379
+        },
+        {
+          "ids": [
+            "te06"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order Refusal\n\nLabel: Order Refusal",
+            "input_tokens": 211,
+            "output_tokens": 12,
+            "seconds": 2.859492207877338
+          },
+          "elapsed": 2.859534792136401
+        },
+        {
+          "ids": [
+            "te35"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order Status: Delivered, Order Status: Not Delivered, Order Status: Shipped, Order Status: Received, Order Status: Shipment Completed, Order Status: Order Cancelled, Order Status: Order Cancellation Accepted, Order Status: Order Cancellation Refused, Order Status: Order Cancellation Refunded, Order Status: Order Cancellation Refunded, Order Status: Order C",
+            "input_tokens": 217,
+            "output_tokens": 80,
+            "seconds": 9.648795875255018
+          },
+          "elapsed": 9.648825084324926
+        },
+        {
+          "ids": [
+            "te07"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Платежные операции\n\nLabel: Сумма оплат: X рублей Y копейки, X - сумма платежа, Y - сумма копейки.",
+            "input_tokens": 214,
+            "output_tokens": 42,
+            "seconds": 6.759430292062461
+          },
+          "elapsed": 6.759461792185903
+        },
+        {
+          "ids": [
+            "te09"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Пункт выдачи принимает возврат. Деньги ушли на закрытую карту, что делать?",
+            "input_tokens": 215,
+            "output_tokens": 28,
+            "seconds": 4.768749457783997
+          },
+          "elapsed": 4.7688047918491066
+        },
+        {
+          "ids": [
+            "te15"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Заказ больше не нужен",
+            "input_tokens": 219,
+            "output_tokens": 10,
+            "seconds": 1.9183658342808485
+          },
+          "elapsed": 1.918399166315794
+        },
+        {
+          "ids": [
+            "te16"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Вернуть товар, если не удалось вернуть нераспечатанный товар.",
+            "input_tokens": 208,
+            "output_tokens": 20,
+            "seconds": 2.1859502089209855
+          },
+          "elapsed": 2.1860179170034826
+        },
+        {
+          "ids": [
+            "te18"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Заказ из трёх книг оставьте в силе, а блокнот из него уберите.",
+            "input_tokens": 215,
+            "output_tokens": 29,
+            "seconds": 2.665889541618526
+          },
+          "elapsed": 2.6659160838462412
+        },
+        {
+          "ids": [
+            "te02"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Операция в банке успешна, сайт снова просит ввести карту.",
+            "input_tokens": 208,
+            "output_tokens": 21,
+            "seconds": 2.035151124931872
+          },
+          "elapsed": 2.0351816252805293
+        },
+        {
+          "ids": [
+            "te08"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Заказ: Переключение способа оплаты.",
+            "input_tokens": 210,
+            "output_tokens": 17,
+            "seconds": 1.5991823342628777
+          },
+          "elapsed": 1.599209416192025
+        },
+        {
+          "ids": [
+            "te41"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Пользовательская информация: После восстановления пароля каждый вход требует новый код, а письма не доходят.",
+            "input_tokens": 213,
+            "output_tokens": 31,
+            "seconds": 2.1378472922369838
+          },
+          "elapsed": 2.137878708075732
+        }
+      ]
+    },
+    "en_0.5B": {
+      "summary": {
+        "requests": 45,
+        "n": 45,
+        "correct": 5,
+        "accuracy": 0.1111111111111111,
+        "macro_f1": 0.15238095238095237,
+        "invalid": 36,
+        "input_tokens": 6345,
+        "output_tokens": 339,
+        "total_seconds": 38.76180454296991,
+        "median_request_seconds": 0.8832410001195967,
+        "p95_request_seconds": 1.2554929920472204,
+        "seconds_per_label": 0.8613734342882202
+      },
+      "requests": [
+        {
+          "ids": [
+            "te19"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order Confirmation",
+            "input_tokens": 144,
+            "output_tokens": 5,
+            "seconds": 0.9406134998425841
+          },
+          "elapsed": 0.940639500040561
+        },
+        {
+          "ids": [
+            "te22"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Profile Access",
+            "input_tokens": 141,
+            "output_tokens": 5,
+            "seconds": 1.0671163341030478
+          },
+          "elapsed": 1.0671404590830207
+        },
+        {
+          "ids": [
+            "te37"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Profile access",
+            "input_tokens": 142,
+            "output_tokens": 5,
+            "seconds": 0.9868760001845658
+          },
+          "elapsed": 0.9869007910601795
+        },
+        {
+          "ids": [
+            "te11"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order: Remove Item: Order: Cancel",
+            "input_tokens": 145,
+            "output_tokens": 11,
+            "seconds": 1.264695541933179
+          },
+          "elapsed": 1.2647177088074386
+        },
+        {
+          "ids": [
+            "te24"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "Label: Shipment",
+            "input_tokens": 142,
+            "output_tokens": 5,
+            "seconds": 0.9651142498478293
+          },
+          "elapsed": 0.9651408749632537
+        },
+        {
+          "ids": [
+            "te10"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Billing: Payment",
+            "input_tokens": 141,
+            "output_tokens": 6,
+            "seconds": 0.9181273342110217
+          },
+          "elapsed": 0.9181525828316808
+        },
+        {
+          "ids": [
+            "te29"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "Label: Item",
+            "input_tokens": 140,
+            "output_tokens": 4,
+            "seconds": 0.7461294578388333
+          },
+          "elapsed": 0.74615383381024
+        },
+        {
+          "ids": [
+            "te33"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order Size",
+            "input_tokens": 142,
+            "output_tokens": 5,
+            "seconds": 0.7846171674318612
+          },
+          "elapsed": 0.7846392919309437
+        },
+        {
+          "ids": [
+            "te13"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Shipment: delivery details of a parcel.",
+            "input_tokens": 138,
+            "output_tokens": 10,
+            "seconds": 0.9180161668919027
+          },
+          "elapsed": 0.9180371668189764
+        },
+        {
+          "ids": [
+            "te04"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Chек: Receipt",
+            "input_tokens": 145,
+            "output_tokens": 7,
+            "seconds": 0.7696138750761747
+          },
+          "elapsed": 0.7696406249888241
+        },
+        {
+          "ids": [
+            "te34"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: item: wrong, missing, incomplete or faulty item.",
+            "input_tokens": 139,
+            "output_tokens": 14,
+            "seconds": 0.9510054159909487
+          },
+          "elapsed": 0.9510422921739519
+        },
+        {
+          "ids": [
+            "te05"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Payment error",
+            "input_tokens": 135,
+            "output_tokens": 5,
+            "seconds": 0.646004790905863
+          },
+          "elapsed": 0.6460264581255615
+        },
+        {
+          "ids": [
+            "te45"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Account: profile access or login, registration or stored profile details.",
+            "input_tokens": 146,
+            "output_tokens": 16,
+            "seconds": 1.0033913748338819
+          },
+          "elapsed": 1.0034390832297504
+        },
+        {
+          "ids": [
+            "te25"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "Label: Cancel",
+            "input_tokens": 136,
+            "output_tokens": 4,
+            "seconds": 0.5971357501111925
+          },
+          "elapsed": 0.5971643328666687
+        },
+        {
+          "ids": [
+            "te12"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order Refusal",
+            "input_tokens": 139,
+            "output_tokens": 6,
+            "seconds": 0.629552333150059
+          },
+          "elapsed": 0.6295832917094231
+        },
+        {
+          "ids": [
+            "te32"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Purchase item error",
+            "input_tokens": 145,
+            "output_tokens": 6,
+            "seconds": 0.6042820420116186
+          },
+          "elapsed": 0.6043070410378277
+        },
+        {
+          "ids": [
+            "te27"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Status: \"Выдано\" появился ночью, хотя я не забирал коробку.",
+            "input_tokens": 141,
+            "output_tokens": 26,
+            "seconds": 1.2185642081312835
+          },
+          "elapsed": 1.218594125006348
+        },
+        {
+          "ids": [
+            "te39"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Registration error",
+            "input_tokens": 134,
+            "output_tokens": 5,
+            "seconds": 0.5970611250959337
+          },
+          "elapsed": 0.597081582993269
+        },
+        {
+          "ids": [
+            "te40"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Account: profile access or login, registration or stored profile details.",
+            "input_tokens": 140,
+            "output_tokens": 16,
+            "seconds": 0.9187863753177226
+          },
+          "elapsed": 0.9188086250796914
+        },
+        {
+          "ids": [
+            "te30"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Memory size 128 or 256 GB",
+            "input_tokens": 140,
+            "output_tokens": 15,
+            "seconds": 0.8832198344171047
+          },
+          "elapsed": 0.8832410001195967
+        },
+        {
+          "ids": [
+            "te14"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order Refund",
+            "input_tokens": 140,
+            "output_tokens": 6,
+            "seconds": 0.6011863341554999
+          },
+          "elapsed": 0.6012091669254005
+        },
+        {
+          "ids": [
+            "te26"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "Label: Shipment",
+            "input_tokens": 145,
+            "output_tokens": 5,
+            "seconds": 0.6290756668895483
+          },
+          "elapsed": 0.629099499899894
+        },
+        {
+          "ids": [
+            "te21"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "Label: item",
+            "input_tokens": 148,
+            "output_tokens": 4,
+            "seconds": 0.5692467498593032
+          },
+          "elapsed": 0.5692688748240471
+        },
+        {
+          "ids": [
+            "te23"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order status and delivery information",
+            "input_tokens": 136,
+            "output_tokens": 8,
+            "seconds": 0.7347380830906332
+          },
+          "elapsed": 0.734760083258152
+        },
+        {
+          "ids": [
+            "te31"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Package received promptly, but only one package inside.",
+            "input_tokens": 139,
+            "output_tokens": 13,
+            "seconds": 0.9821453327313066
+          },
+          "elapsed": 0.9821734162978828
+        },
+        {
+          "ids": [
+            "te42"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Add multiple accounts to one account",
+            "input_tokens": 137,
+            "output_tokens": 9,
+            "seconds": 0.9112325836904347
+          },
+          "elapsed": 0.9112812923267484
+        },
+        {
+          "ids": [
+            "te01"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Billing: payment",
+            "input_tokens": 143,
+            "output_tokens": 6,
+            "seconds": 0.6885506669059396
+          },
+          "elapsed": 0.6885759998112917
+        },
+        {
+          "ids": [
+            "te20"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "Label: Shipment",
+            "input_tokens": 139,
+            "output_tokens": 5,
+            "seconds": 0.6156136249192059
+          },
+          "elapsed": 0.6156372502446175
+        },
+        {
+          "ids": [
+            "te17"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "Label: Shipment",
+            "input_tokens": 141,
+            "output_tokens": 5,
+            "seconds": 0.6348782498389482
+          },
+          "elapsed": 0.6349010830745101
+        },
+        {
+          "ids": [
+            "te44"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Address",
+            "input_tokens": 142,
+            "output_tokens": 4,
+            "seconds": 0.582398375030607
+          },
+          "elapsed": 0.582423500251025
+        },
+        {
+          "ids": [
+            "te38"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order Address: Remove",
+            "input_tokens": 142,
+            "output_tokens": 7,
+            "seconds": 0.6470924587920308
+          },
+          "elapsed": 0.6471149576827884
+        },
+        {
+          "ids": [
+            "te36"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "Label: item",
+            "input_tokens": 147,
+            "output_tokens": 4,
+            "seconds": 0.5537980003282428
+          },
+          "elapsed": 0.5538193751126528
+        },
+        {
+          "ids": [
+            "te43"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Login",
+            "input_tokens": 141,
+            "output_tokens": 4,
+            "seconds": 0.5141783333383501
+          },
+          "elapsed": 0.5142009588889778
+        },
+        {
+          "ids": [
+            "te03"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "Label: Shipment",
+            "input_tokens": 142,
+            "output_tokens": 5,
+            "seconds": 0.5962701672688127
+          },
+          "elapsed": 0.5962947499938309
+        },
+        {
+          "ids": [
+            "te28"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: item: wrong, missing, incomplete or faulty item.",
+            "input_tokens": 138,
+            "output_tokens": 14,
+            "seconds": 0.85523816710338
+          },
+          "elapsed": 0.855271500069648
+        },
+        {
+          "ids": [
+            "te06"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order Status: Delivered",
+            "input_tokens": 139,
+            "output_tokens": 8,
+            "seconds": 0.7003983752802014
+          },
+          "elapsed": 0.7004317501559854
+        },
+        {
+          "ids": [
+            "te35"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: item: product question, wrong, missing, incomplete or faulty item",
+            "input_tokens": 145,
+            "output_tokens": 16,
+            "seconds": 1.3832479161210358
+          },
+          "elapsed": 1.3832935420796275
+        },
+        {
+          "ids": [
+            "te07"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Billing: payment",
+            "input_tokens": 142,
+            "output_tokens": 6,
+            "seconds": 1.1333036250434816
+          },
+          "elapsed": 1.1333416672423482
+        },
+        {
+          "ids": [
+            "te09"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: refund",
+            "input_tokens": 143,
+            "output_tokens": 4,
+            "seconds": 1.1007526656612754
+          },
+          "elapsed": 1.1007792502641678
+        },
+        {
+          "ids": [
+            "te15"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order Refund",
+            "input_tokens": 147,
+            "output_tokens": 6,
+            "seconds": 1.066050250083208
+          },
+          "elapsed": 1.066077208146453
+        },
+        {
+          "ids": [
+            "te16"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: refund",
+            "input_tokens": 136,
+            "output_tokens": 4,
+            "seconds": 1.3490149159915745
+          },
+          "elapsed": 1.3490406670607626
+        },
+        {
+          "ids": [
+            "te18"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: order rejection",
+            "input_tokens": 143,
+            "output_tokens": 5,
+            "seconds": 1.1676837923005223
+          },
+          "elapsed": 1.1677086250856519
+        },
+        {
+          "ids": [
+            "te02"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Order processing",
+            "input_tokens": 136,
+            "output_tokens": 5,
+            "seconds": 1.1492068748921156
+          },
+          "elapsed": 1.1492352918721735
+        },
+        {
+          "ids": [
+            "te08"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Payment",
+            "input_tokens": 138,
+            "output_tokens": 4,
+            "seconds": 1.017053332645446
+          },
+          "elapsed": 1.0170849999412894
+        },
+        {
+          "ids": [
+            "te41"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: Payment and Account",
+            "input_tokens": 141,
+            "output_tokens": 6,
+            "seconds": 1.1682992917485535
+          },
+          "elapsed": 1.1683291657827795
+        }
+      ]
+    },
+    "minimal_0.5B": {
+      "summary": {
+        "requests": 45,
+        "n": 45,
+        "correct": 15,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.36666666666666664,
+        "invalid": 24,
+        "input_tokens": 6030,
+        "output_tokens": 183,
+        "total_seconds": 37.43049179157242,
+        "median_request_seconds": 0.7839022078551352,
+        "p95_request_seconds": 1.1020525412634015,
+        "seconds_per_label": 0.8317887064793872
+      },
+      "requests": [
+        {
+          "ids": [
+            "te19"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "order",
+            "input_tokens": 137,
+            "output_tokens": 2,
+            "seconds": 0.8466688343323767
+          },
+          "elapsed": 0.8467282922938466
+        },
+        {
+          "ids": [
+            "te22"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 134,
+            "output_tokens": 2,
+            "seconds": 0.8646583752706647
+          },
+          "elapsed": 0.8646839167922735
+        },
+        {
+          "ids": [
+            "te37"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 0.6830213330686092
+          },
+          "elapsed": 0.6830452922731638
+        },
+        {
+          "ids": [
+            "te11"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "order rejection",
+            "input_tokens": 138,
+            "output_tokens": 3,
+            "seconds": 0.7647024169564247
+          },
+          "elapsed": 0.7647283328697085
+        },
+        {
+          "ids": [
+            "te24"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "shipment: delivery details of a parcel",
+            "input_tokens": 135,
+            "output_tokens": 8,
+            "seconds": 0.9524049577303231
+          },
+          "elapsed": 0.9524262500926852
+        },
+        {
+          "ids": [
+            "te10"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "billing: cancel",
+            "input_tokens": 134,
+            "output_tokens": 4,
+            "seconds": 0.7512568333186209
+          },
+          "elapsed": 0.7512789159081876
+        },
+        {
+          "ids": [
+            "te29"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 133,
+            "output_tokens": 2,
+            "seconds": 0.8006584579125047
+          },
+          "elapsed": 0.8006834997795522
+        },
+        {
+          "ids": [
+            "te33"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "item: wrong",
+            "input_tokens": 135,
+            "output_tokens": 4,
+            "seconds": 0.8156057498417795
+          },
+          "elapsed": 0.8156324997544289
+        },
+        {
+          "ids": [
+            "te13"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 131,
+            "output_tokens": 2,
+            "seconds": 0.6641148328781128
+          },
+          "elapsed": 0.6641382910311222
+        },
+        {
+          "ids": [
+            "te04"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "billing: refund",
+            "input_tokens": 138,
+            "output_tokens": 4,
+            "seconds": 0.6521805003285408
+          },
+          "elapsed": 0.6522025000303984
+        },
+        {
+          "ids": [
+            "te34"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 132,
+            "output_tokens": 2,
+            "seconds": 0.6320115001872182
+          },
+          "elapsed": 0.6320365420542657
+        },
+        {
+          "ids": [
+            "te05"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "billing: payment",
+            "input_tokens": 128,
+            "output_tokens": 4,
+            "seconds": 0.6147685409523547
+          },
+          "elapsed": 0.6147932917810977
+        },
+        {
+          "ids": [
+            "te45"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 139,
+            "output_tokens": 2,
+            "seconds": 0.662804416846484
+          },
+          "elapsed": 0.6628307499922812
+        },
+        {
+          "ids": [
+            "te25"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 129,
+            "output_tokens": 2,
+            "seconds": 0.5740993339568377
+          },
+          "elapsed": 0.5741272079758346
+        },
+        {
+          "ids": [
+            "te12"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 132,
+            "output_tokens": 2,
+            "seconds": 0.6466839998029172
+          },
+          "elapsed": 0.6467100842855871
+        },
+        {
+          "ids": [
+            "te32"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 138,
+            "output_tokens": 2,
+            "seconds": 0.6186375413089991
+          },
+          "elapsed": 0.6186632090248168
+        },
+        {
+          "ids": [
+            "te27"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 134,
+            "output_tokens": 2,
+            "seconds": 0.6175404172390699
+          },
+          "elapsed": 0.6175639173015952
+        },
+        {
+          "ids": [
+            "te39"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 127,
+            "output_tokens": 2,
+            "seconds": 0.5355603750795126
+          },
+          "elapsed": 0.5355866248719394
+        },
+        {
+          "ids": [
+            "te40"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 133,
+            "output_tokens": 2,
+            "seconds": 0.7291675410233438
+          },
+          "elapsed": 0.7291934592649341
+        },
+        {
+          "ids": [
+            "te30"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "128 ГБ",
+            "input_tokens": 133,
+            "output_tokens": 6,
+            "seconds": 0.885223750025034
+          },
+          "elapsed": 0.8852515001781285
+        },
+        {
+          "ids": [
+            "te14"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "item: wrong",
+            "input_tokens": 133,
+            "output_tokens": 4,
+            "seconds": 0.7664595833048224
+          },
+          "elapsed": 0.76648462517187
+        },
+        {
+          "ids": [
+            "te26"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "shipment: location, receipt or delivery details of a parcel.",
+            "input_tokens": 138,
+            "output_tokens": 12,
+            "seconds": 1.0500585408881307
+          },
+          "elapsed": 1.0500818328000605
+        },
+        {
+          "ids": [
+            "te21"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Shipment: receipt or delivery details of a parcel.",
+            "input_tokens": 141,
+            "output_tokens": 12,
+            "seconds": 1.0505909170024097
+          },
+          "elapsed": 1.0506168333813548
+        },
+        {
+          "ids": [
+            "te23"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "order, delivery details",
+            "input_tokens": 129,
+            "output_tokens": 5,
+            "seconds": 0.7838804582133889
+          },
+          "elapsed": 0.7839022078551352
+        },
+        {
+          "ids": [
+            "te31"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "shipment: location, receipt or delivery details of a parcel.",
+            "input_tokens": 132,
+            "output_tokens": 12,
+            "seconds": 1.28396674990654
+          },
+          "elapsed": 1.283988832961768
+        },
+        {
+          "ids": [
+            "te42"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 130,
+            "output_tokens": 2,
+            "seconds": 0.7971160421147943
+          },
+          "elapsed": 0.7971394159831107
+        },
+        {
+          "ids": [
+            "te01"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "shipment: delivery details",
+            "input_tokens": 136,
+            "output_tokens": 5,
+            "seconds": 0.8511497499421239
+          },
+          "elapsed": 0.851172249764204
+        },
+        {
+          "ids": [
+            "te20"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "shipment: location, receipt or delivery details of a parcel.",
+            "input_tokens": 132,
+            "output_tokens": 12,
+            "seconds": 1.0996535406447947
+          },
+          "elapsed": 1.0996753750368953
+        },
+        {
+          "ids": [
+            "te17"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "shipment: delivery details of a parcel",
+            "input_tokens": 134,
+            "output_tokens": 8,
+            "seconds": 1.0092102498747408
+          },
+          "elapsed": 1.0092360829003155
+        },
+        {
+          "ids": [
+            "te44"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "address",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 0.7578091667965055
+          },
+          "elapsed": 0.7578346249647439
+        },
+        {
+          "ids": [
+            "te38"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 0.7547162501141429
+          },
+          "elapsed": 0.7547490419819951
+        },
+        {
+          "ids": [
+            "te36"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 140,
+            "output_tokens": 2,
+            "seconds": 0.7310376670211554
+          },
+          "elapsed": 0.7310701250098646
+        },
+        {
+          "ids": [
+            "te43"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 134,
+            "output_tokens": 2,
+            "seconds": 0.7316438751295209
+          },
+          "elapsed": 0.7316655409522355
+        },
+        {
+          "ids": [
+            "te03"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 1.0720851249061525
+          },
+          "elapsed": 1.0721474587917328
+        },
+        {
+          "ids": [
+            "te28"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 131,
+            "output_tokens": 2,
+            "seconds": 1.0823215832933784
+          },
+          "elapsed": 1.0823495825752616
+        },
+        {
+          "ids": [
+            "te06"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "order decline",
+            "input_tokens": 132,
+            "output_tokens": 3,
+            "seconds": 1.0622699582017958
+          },
+          "elapsed": 1.0622949171811342
+        },
+        {
+          "ids": [
+            "te35"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "item: item question, wrong, missing, incomplete or faulty",
+            "input_tokens": 138,
+            "output_tokens": 12,
+            "seconds": 1.4336983747780323
+          },
+          "elapsed": 1.4337238748557866
+        },
+        {
+          "ids": [
+            "te07"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "billing: receipt",
+            "input_tokens": 135,
+            "output_tokens": 4,
+            "seconds": 1.0529754590243101
+          },
+          "elapsed": 1.052997125312686
+        },
+        {
+          "ids": [
+            "te09"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "refund",
+            "input_tokens": 136,
+            "output_tokens": 2,
+            "seconds": 0.779504541773349
+          },
+          "elapsed": 0.779532749671489
+        },
+        {
+          "ids": [
+            "te15"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "order",
+            "input_tokens": 140,
+            "output_tokens": 2,
+            "seconds": 0.8146984158083797
+          },
+          "elapsed": 0.8147198329679668
+        },
+        {
+          "ids": [
+            "te16"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "shipment: delivery details of a parcel.",
+            "input_tokens": 129,
+            "output_tokens": 9,
+            "seconds": 1.1026189578697085
+          },
+          "elapsed": 1.102646832820028
+        },
+        {
+          "ids": [
+            "te18"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "order",
+            "input_tokens": 136,
+            "output_tokens": 2,
+            "seconds": 0.8133933749049902
+          },
+          "elapsed": 0.8134175422601402
+        },
+        {
+          "ids": [
+            "te02"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 129,
+            "output_tokens": 2,
+            "seconds": 0.6546837077476084
+          },
+          "elapsed": 0.6547229173593223
+        },
+        {
+          "ids": [
+            "te08"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "billing"
+          ],
+          "reply": {
+            "text": "billing",
+            "input_tokens": 131,
+            "output_tokens": 2,
+            "seconds": 0.830000082962215
+          },
+          "elapsed": 0.8300245832651854
+        },
+        {
+          "ids": [
+            "te41"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 134,
+            "output_tokens": 2,
+            "seconds": 0.7519680000841618
+          },
+          "elapsed": 0.7519932081922889
+        }
+      ]
+    },
+    "en_3B": {
+      "summary": {
+        "requests": 45,
+        "n": 45,
+        "correct": 13,
+        "accuracy": 0.28888888888888886,
+        "macro_f1": 0.38871794871794874,
+        "invalid": 30,
+        "input_tokens": 6345,
+        "output_tokens": 460,
+        "total_seconds": 164.92457778705284,
+        "median_request_seconds": 2.8337243339046836,
+        "p95_request_seconds": 8.412686599511654,
+        "seconds_per_label": 3.664990617490063
+      },
+      "requests": [
+        {
+          "ids": [
+            "te19"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "Label: shipment",
+            "input_tokens": 144,
+            "output_tokens": 4,
+            "seconds": 4.672536375001073
+          },
+          "elapsed": 4.6725655840709805
+        },
+        {
+          "ids": [
+            "te22"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: profile access or login, registration or stored profile details.",
+            "input_tokens": 141,
+            "output_tokens": 14,
+            "seconds": 10.80719391675666
+          },
+          "elapsed": 10.807241625152528
+        },
+        {
+          "ids": [
+            "te37"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: account: profile access or login, registration or stored profile details.",
+            "input_tokens": 142,
+            "output_tokens": 16,
+            "seconds": 8.769259000197053
+          },
+          "elapsed": 8.769287082832307
+        },
+        {
+          "ids": [
+            "te11"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "Label: cancel",
+            "input_tokens": 145,
+            "output_tokens": 4,
+            "seconds": 5.059984541963786
+          },
+          "elapsed": 5.06001220876351
+        },
+        {
+          "ids": [
+            "te24"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Посылка уже доставлена и находится в пункте получения, который сейчас закрыт на ремонт.",
+            "input_tokens": 142,
+            "output_tokens": 26,
+            "seconds": 6.9395682499744
+          },
+          "elapsed": 6.939595208037645
+        },
+        {
+          "ids": [
+            "te10"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Платёг: не прошёл платеж.",
+            "input_tokens": 141,
+            "output_tokens": 13,
+            "seconds": 4.460486500058323
+          },
+          "elapsed": 4.460511416196823
+        },
+        {
+          "ids": [
+            "te29"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: item: product question",
+            "input_tokens": 140,
+            "output_tokens": 7,
+            "seconds": 3.9198187082074583
+          },
+          "elapsed": 3.9198527080006897
+        },
+        {
+          "ids": [
+            "te33"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: item: size mismatch",
+            "input_tokens": 142,
+            "output_tokens": 7,
+            "seconds": 4.1016347501426935
+          },
+          "elapsed": 4.1016590828076005
+        },
+        {
+          "ids": [
+            "te13"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: item: wrong item",
+            "input_tokens": 138,
+            "output_tokens": 7,
+            "seconds": 3.099723958875984
+          },
+          "elapsed": 3.099750000052154
+        },
+        {
+          "ids": [
+            "te04"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: billing: payment",
+            "input_tokens": 145,
+            "output_tokens": 6,
+            "seconds": 2.5649410830810666
+          },
+          "elapsed": 2.5649680830538273
+        },
+        {
+          "ids": [
+            "te34"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: item: product question",
+            "input_tokens": 139,
+            "output_tokens": 7,
+            "seconds": 2.4346512919291854
+          },
+          "elapsed": 2.4346817089244723
+        },
+        {
+          "ids": [
+            "te05"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: payment",
+            "input_tokens": 135,
+            "output_tokens": 4,
+            "seconds": 2.015459124930203
+          },
+          "elapsed": 2.015483709052205
+        },
+        {
+          "ids": [
+            "te45"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: account: profile access or login",
+            "input_tokens": 146,
+            "output_tokens": 9,
+            "seconds": 2.4999773330055177
+          },
+          "elapsed": 2.50001124991104
+        },
+        {
+          "ids": [
+            "te25"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "Label: shipment",
+            "input_tokens": 136,
+            "output_tokens": 4,
+            "seconds": 2.2688108747825027
+          },
+          "elapsed": 2.268845458049327
+        },
+        {
+          "ids": [
+            "te12"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "Label: cancel",
+            "input_tokens": 139,
+            "output_tokens": 4,
+            "seconds": 2.465107041876763
+          },
+          "elapsed": 2.4651352502405643
+        },
+        {
+          "ids": [
+            "te32"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: item: wrong",
+            "input_tokens": 145,
+            "output_tokens": 6,
+            "seconds": 2.8336997497826815
+          },
+          "elapsed": 2.8337243339046836
+        },
+        {
+          "ids": [
+            "te27"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "Label: shipment",
+            "input_tokens": 141,
+            "output_tokens": 4,
+            "seconds": 2.7646739170886576
+          },
+          "elapsed": 2.7646986660547554
+        },
+        {
+          "ids": [
+            "te39"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: registration",
+            "input_tokens": 134,
+            "output_tokens": 4,
+            "seconds": 2.88573683379218
+          },
+          "elapsed": 2.885763875208795
+        },
+        {
+          "ids": [
+            "te40"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "Label: account",
+            "input_tokens": 140,
+            "output_tokens": 4,
+            "seconds": 3.0334049169905484
+          },
+          "elapsed": 3.033430625218898
+        },
+        {
+          "ids": [
+            "te30"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: item: product question",
+            "input_tokens": 140,
+            "output_tokens": 7,
+            "seconds": 3.5496286670677364
+          },
+          "elapsed": 3.5496525829657912
+        },
+        {
+          "ids": [
+            "te14"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "Label: cancel",
+            "input_tokens": 140,
+            "output_tokens": 4,
+            "seconds": 3.0494811250828207
+          },
+          "elapsed": 3.049506875220686
+        },
+        {
+          "ids": [
+            "te26"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: shipment: location",
+            "input_tokens": 145,
+            "output_tokens": 6,
+            "seconds": 2.7689118329435587
+          },
+          "elapsed": 2.768961957655847
+        },
+        {
+          "ids": [
+            "te21"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "Label: shipment",
+            "input_tokens": 148,
+            "output_tokens": 4,
+            "seconds": 2.5983618749305606
+          },
+          "elapsed": 2.5983911668881774
+        },
+        {
+          "ids": [
+            "te23"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Заказ доставлен и информация о местоположении заказа недоступна.",
+            "input_tokens": 136,
+            "output_tokens": 22,
+            "seconds": 3.846605041064322
+          },
+          "elapsed": 3.8466288750059903
+        },
+        {
+          "ids": [
+            "te31"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: item: wrong",
+            "input_tokens": 139,
+            "output_tokens": 6,
+            "seconds": 2.2788227079436183
+          },
+          "elapsed": 2.2788490001112223
+        },
+        {
+          "ids": [
+            "te42"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "Label: account",
+            "input_tokens": 137,
+            "output_tokens": 4,
+            "seconds": 2.024664499796927
+          },
+          "elapsed": 2.024693625047803
+        },
+        {
+          "ids": [
+            "te01"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: billing: payment",
+            "input_tokens": 143,
+            "output_tokens": 6,
+            "seconds": 2.1154504576697946
+          },
+          "elapsed": 2.1154836248606443
+        },
+        {
+          "ids": [
+            "te20"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "Label: shipment",
+            "input_tokens": 139,
+            "output_tokens": 4,
+            "seconds": 2.034662750083953
+          },
+          "elapsed": 2.034688583109528
+        },
+        {
+          "ids": [
+            "te17"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Покупка была отменена из-за высокой стоимости по сравнению с суммой.",
+            "input_tokens": 141,
+            "output_tokens": 24,
+            "seconds": 3.4352804576046765
+          },
+          "elapsed": 3.4353028750047088
+        },
+        {
+          "ids": [
+            "te44"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "Label: shipment",
+            "input_tokens": 142,
+            "output_tokens": 4,
+            "seconds": 2.315472582820803
+          },
+          "elapsed": 2.3155024577863514
+        },
+        {
+          "ids": [
+            "te38"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "Label: account",
+            "input_tokens": 142,
+            "output_tokens": 4,
+            "seconds": 2.2154404590837657
+          },
+          "elapsed": 2.2154642501845956
+        },
+        {
+          "ids": [
+            "te36"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: item: product question",
+            "input_tokens": 147,
+            "output_tokens": 7,
+            "seconds": 2.330580750014633
+          },
+          "elapsed": 2.3306055827997625
+        },
+        {
+          "ids": [
+            "te43"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: account: profile access or login, registration or stored profile details.",
+            "input_tokens": 141,
+            "output_tokens": 16,
+            "seconds": 2.9355164165608585
+          },
+          "elapsed": 2.935539875179529
+        },
+        {
+          "ids": [
+            "te03"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Здесь клиент интересуется сроком зачисления возврата средств.",
+            "input_tokens": 142,
+            "output_tokens": 17,
+            "seconds": 3.032793332822621
+          },
+          "elapsed": 3.0328206247650087
+        },
+        {
+          "ids": [
+            "te28"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: item: product question",
+            "input_tokens": 138,
+            "output_tokens": 7,
+            "seconds": 2.1642334167845547
+          },
+          "elapsed": 2.164259708020836
+        },
+        {
+          "ids": [
+            "te06"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: billing: payment",
+            "input_tokens": 139,
+            "output_tokens": 6,
+            "seconds": 2.0526720830239356
+          },
+          "elapsed": 2.052695833146572
+        },
+        {
+          "ids": [
+            "te35"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "Label: item",
+            "input_tokens": 145,
+            "output_tokens": 4,
+            "seconds": 1.8858483750373125
+          },
+          "elapsed": 1.8858778746798635
+        },
+        {
+          "ids": [
+            "te07"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Label: billing: payment",
+            "input_tokens": 142,
+            "output_tokens": 6,
+            "seconds": 2.084387917071581
+          },
+          "elapsed": 2.0844252910465
+        },
+        {
+          "ids": [
+            "te09"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "Label: account",
+            "input_tokens": 143,
+            "output_tokens": 4,
+            "seconds": 2.028485791757703
+          },
+          "elapsed": 2.028508458286524
+        },
+        {
+          "ids": [
+            "te15"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "Label: cancel",
+            "input_tokens": 147,
+            "output_tokens": 4,
+            "seconds": 2.0366370412521064
+          },
+          "elapsed": 2.0366637078113854
+        },
+        {
+          "ids": [
+            "te16"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Вернулся товар из-за ошибки в дате мероприятия.",
+            "input_tokens": 136,
+            "output_tokens": 17,
+            "seconds": 3.114897415973246
+          },
+          "elapsed": 3.1149200410582125
+        },
+        {
+          "ids": [
+            "te18"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Заказ из трёх книг оставьте в силе, а блокнот уберите. Так как это касается отмены или отката заказа и возврата блокнота, соответствие это 'cancel' и 'item'.",
+            "input_tokens": 143,
+            "output_tokens": 61,
+            "seconds": 13.68264895817265
+          },
+          "elapsed": 13.682674000039697
+        },
+        {
+          "ids": [
+            "te02"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Здесь клиент хочет подтвердить успешность операции и ввод карты, что касается платежа.",
+            "input_tokens": 136,
+            "output_tokens": 25,
+            "seconds": 6.9862517500296235
+          },
+          "elapsed": 6.986284666229039
+        },
+        {
+          "ids": [
+            "te08"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "Заказ: shipment, и требуется изменение способа оплаты. Поэтому соответствующим разделом будет 'shipment'.",
+            "input_tokens": 138,
+            "output_tokens": 27,
+            "seconds": 6.1466104169376194
+          },
+          "elapsed": 6.146638500038534
+        },
+        {
+          "ids": [
+            "te41"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "account: profile access or login, registration or stored profile details.",
+            "input_tokens": 141,
+            "output_tokens": 14,
+            "seconds": 4.612290832679719
+          },
+          "elapsed": 4.612319874577224
+        }
+      ]
+    },
+    "minimal_3B": {
+      "summary": {
+        "requests": 45,
+        "n": 45,
+        "correct": 37,
+        "accuracy": 0.8222222222222222,
+        "macro_f1": 0.8318421052631578,
+        "invalid": 1,
+        "input_tokens": 6030,
+        "output_tokens": 90,
+        "total_seconds": 139.40443670889363,
+        "median_request_seconds": 2.983698375057429,
+        "p95_request_seconds": 4.2680082831531765,
+        "seconds_per_label": 3.097876371308747
+      },
+      "requests": [
+        {
+          "ids": [
+            "te19"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 137,
+            "output_tokens": 2,
+            "seconds": 4.269462250173092
+          },
+          "elapsed": 4.269489833153784
+        },
+        {
+          "ids": [
+            "te22"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 134,
+            "output_tokens": 2,
+            "seconds": 4.2619409170001745
+          },
+          "elapsed": 4.262082083150744
+        },
+        {
+          "ids": [
+            "te37"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 3.9537514159455895
+          },
+          "elapsed": 3.953866375144571
+        },
+        {
+          "ids": [
+            "te11"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 138,
+            "output_tokens": 2,
+            "seconds": 3.1059617497958243
+          },
+          "elapsed": 3.1060080002062023
+        },
+        {
+          "ids": [
+            "te24"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 3.9780786661431193
+          },
+          "elapsed": 3.978118000086397
+        },
+        {
+          "ids": [
+            "te10"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 134,
+            "output_tokens": 2,
+            "seconds": 3.3649553330615163
+          },
+          "elapsed": 3.364982457831502
+        },
+        {
+          "ids": [
+            "te29"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 133,
+            "output_tokens": 2,
+            "seconds": 3.503846417181194
+          },
+          "elapsed": 3.503895750269294
+        },
+        {
+          "ids": [
+            "te33"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 3.398598250001669
+          },
+          "elapsed": 3.3986349580809474
+        },
+        {
+          "ids": [
+            "te13"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 131,
+            "output_tokens": 2,
+            "seconds": 4.651055708061904
+          },
+          "elapsed": 4.651088207960129
+        },
+        {
+          "ids": [
+            "te04"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "billing"
+          ],
+          "reply": {
+            "text": "billing",
+            "input_tokens": 138,
+            "output_tokens": 2,
+            "seconds": 3.431213583331555
+          },
+          "elapsed": 3.431238042190671
+        },
+        {
+          "ids": [
+            "te34"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 132,
+            "output_tokens": 2,
+            "seconds": 3.2272527078166604
+          },
+          "elapsed": 3.2272778330370784
+        },
+        {
+          "ids": [
+            "te05"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "billing"
+          ],
+          "reply": {
+            "text": "billing",
+            "input_tokens": 128,
+            "output_tokens": 2,
+            "seconds": 2.336565500125289
+          },
+          "elapsed": 2.336589917074889
+        },
+        {
+          "ids": [
+            "te45"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 139,
+            "output_tokens": 2,
+            "seconds": 2.6034726658836007
+          },
+          "elapsed": 2.6035302081145346
+        },
+        {
+          "ids": [
+            "te25"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 129,
+            "output_tokens": 2,
+            "seconds": 3.0894994577392936
+          },
+          "elapsed": 3.089530374854803
+        },
+        {
+          "ids": [
+            "te12"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 132,
+            "output_tokens": 2,
+            "seconds": 2.975110708270222
+          },
+          "elapsed": 2.9751378749497235
+        },
+        {
+          "ids": [
+            "te32"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 138,
+            "output_tokens": 2,
+            "seconds": 2.5662835421971977
+          },
+          "elapsed": 2.5663076667115092
+        },
+        {
+          "ids": [
+            "te27"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 134,
+            "output_tokens": 2,
+            "seconds": 2.2837949581444263
+          },
+          "elapsed": 2.2838177080266178
+        },
+        {
+          "ids": [
+            "te39"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 127,
+            "output_tokens": 2,
+            "seconds": 2.197929250076413
+          },
+          "elapsed": 2.197961542289704
+        },
+        {
+          "ids": [
+            "te40"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 133,
+            "output_tokens": 2,
+            "seconds": 2.8328807498328388
+          },
+          "elapsed": 2.8329144581221044
+        },
+        {
+          "ids": [
+            "te30"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 133,
+            "output_tokens": 2,
+            "seconds": 3.330762999597937
+          },
+          "elapsed": 3.33079025009647
+        },
+        {
+          "ids": [
+            "te14"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 133,
+            "output_tokens": 2,
+            "seconds": 3.219974874984473
+          },
+          "elapsed": 3.2200342500582337
+        },
+        {
+          "ids": [
+            "te26"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 138,
+            "output_tokens": 2,
+            "seconds": 3.168291292153299
+          },
+          "elapsed": 3.168318542186171
+        },
+        {
+          "ids": [
+            "te21"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 141,
+            "output_tokens": 2,
+            "seconds": 2.9836626248434186
+          },
+          "elapsed": 2.983698375057429
+        },
+        {
+          "ids": [
+            "te23"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 129,
+            "output_tokens": 2,
+            "seconds": 2.2190757910721004
+          },
+          "elapsed": 2.219104540999979
+        },
+        {
+          "ids": [
+            "te31"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 132,
+            "output_tokens": 2,
+            "seconds": 2.9487461671233177
+          },
+          "elapsed": 2.9487729580141604
+        },
+        {
+          "ids": [
+            "te42"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 130,
+            "output_tokens": 2,
+            "seconds": 2.868094750214368
+          },
+          "elapsed": 2.8681237921118736
+        },
+        {
+          "ids": [
+            "te01"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "billing"
+          ],
+          "reply": {
+            "text": "billing",
+            "input_tokens": 136,
+            "output_tokens": 2,
+            "seconds": 2.964115541893989
+          },
+          "elapsed": 2.964156583417207
+        },
+        {
+          "ids": [
+            "te20"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 132,
+            "output_tokens": 2,
+            "seconds": 3.284299165941775
+          },
+          "elapsed": 3.2843293747864664
+        },
+        {
+          "ids": [
+            "te17"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 134,
+            "output_tokens": 2,
+            "seconds": 4.416317125316709
+          },
+          "elapsed": 4.4163548750802875
+        },
+        {
+          "ids": [
+            "te44"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 3.3964898749254644
+          },
+          "elapsed": 3.3965162076056004
+        },
+        {
+          "ids": [
+            "te38"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 2.8162395833060145
+          },
+          "elapsed": 2.816261916887015
+        },
+        {
+          "ids": [
+            "te36"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 140,
+            "output_tokens": 2,
+            "seconds": 2.655742791015655
+          },
+          "elapsed": 2.6558109167963266
+        },
+        {
+          "ids": [
+            "te43"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 134,
+            "output_tokens": 2,
+            "seconds": 2.4568325001746416
+          },
+          "elapsed": 2.4568608328700066
+        },
+        {
+          "ids": [
+            "te03"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "billing"
+          ],
+          "reply": {
+            "text": "billing",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 2.9920565420761704
+          },
+          "elapsed": 2.9920827075839043
+        },
+        {
+          "ids": [
+            "te28"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 131,
+            "output_tokens": 2,
+            "seconds": 3.7985451673157513
+          },
+          "elapsed": 3.7985735842958093
+        },
+        {
+          "ids": [
+            "te06"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "billing"
+          ],
+          "reply": {
+            "text": "billing",
+            "input_tokens": 132,
+            "output_tokens": 2,
+            "seconds": 3.232819916680455
+          },
+          "elapsed": 3.2328460831195116
+        },
+        {
+          "ids": [
+            "te35"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 138,
+            "output_tokens": 2,
+            "seconds": 2.7529689162038267
+          },
+          "elapsed": 2.753005958162248
+        },
+        {
+          "ids": [
+            "te07"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 2.5965678337961435
+          },
+          "elapsed": 2.5965907499194145
+        },
+        {
+          "ids": [
+            "te09"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 136,
+            "output_tokens": 2,
+            "seconds": 2.76782299997285
+          },
+          "elapsed": 2.767847125418484
+        },
+        {
+          "ids": [
+            "te15"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 140,
+            "output_tokens": 2,
+            "seconds": 2.9299083752557635
+          },
+          "elapsed": 2.9299329998902977
+        },
+        {
+          "ids": [
+            "te16"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 129,
+            "output_tokens": 2,
+            "seconds": 2.80388316558674
+          },
+          "elapsed": 2.803926084190607
+        },
+        {
+          "ids": [
+            "te18"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 136,
+            "output_tokens": 2,
+            "seconds": 3.469118250068277
+          },
+          "elapsed": 3.469147624913603
+        },
+        {
+          "ids": [
+            "te02"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "billing"
+          ],
+          "reply": {
+            "text": "billing",
+            "input_tokens": 129,
+            "output_tokens": 2,
+            "seconds": 2.708033666945994
+          },
+          "elapsed": 2.7080606250092387
+        },
+        {
+          "ids": [
+            "te08"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "payment",
+            "input_tokens": 131,
+            "output_tokens": 2,
+            "seconds": 2.056182584259659
+          },
+          "elapsed": 2.056223041843623
+        },
+        {
+          "ids": [
+            "te41"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 134,
+            "output_tokens": 2,
+            "seconds": 2.534563207998872
+          },
+          "elapsed": 2.5345954173244536
+        }
+      ]
+    },
+    "batch_3B": {
+      "summary": {
+        "requests": 9,
+        "n": 45,
+        "correct": 25,
+        "accuracy": 0.5555555555555556,
+        "macro_f1": 0.6431726168568274,
+        "invalid": 15,
+        "input_tokens": 2169,
+        "output_tokens": 227,
+        "total_seconds": 62.48968166531995,
+        "median_request_seconds": 7.075540041085333,
+        "p95_request_seconds": 8.975110691506416,
+        "seconds_per_label": 1.3886595925626655
+      },
+      "requests": [
+        {
+          "ids": [
+            "te19",
+            "te22",
+            "te37",
+            "te11",
+            "te24"
+          ],
+          "gold": [
+            "shipment",
+            "shipment",
+            "account",
+            "cancel",
+            "shipment"
+          ],
+          "predicted": [
+            "shipment",
+            "account",
+            "account",
+            "cancel",
+            "shipment"
+          ],
+          "reply": {
+            "text": "1: shipment\n2: account\n3: account\n4: cancel\n5: shipment",
+            "input_tokens": 249,
+            "output_tokens": 20,
+            "seconds": 7.800795332994312
+          },
+          "elapsed": 7.801309333182871
+        },
+        {
+          "ids": [
+            "te10",
+            "te29",
+            "te33",
+            "te13",
+            "te04"
+          ],
+          "gold": [
+            "cancel",
+            "item",
+            "item",
+            "cancel",
+            "billing"
+          ],
+          "predicted": [
+            "invalid",
+            "invalid",
+            "invalid",
+            "invalid",
+            "invalid"
+          ],
+          "reply": {
+            "text": "1: 1: account\n2: 2: item\n3: 3: shipment\n4: 4: item\n5: 5: billing",
+            "input_tokens": 243,
+            "output_tokens": 35,
+            "seconds": 8.742636791896075
+          },
+          "elapsed": 8.742716166190803
+        },
+        {
+          "ids": [
+            "te34",
+            "te05",
+            "te45",
+            "te25",
+            "te12"
+          ],
+          "gold": [
+            "item",
+            "billing",
+            "account",
+            "shipment",
+            "cancel"
+          ],
+          "predicted": [
+            "item",
+            "account",
+            "account",
+            "shipment",
+            "cancel"
+          ],
+          "reply": {
+            "text": "1: item\n2: account\n3: account\n4: shipment\n5: cancel",
+            "input_tokens": 231,
+            "output_tokens": 20,
+            "seconds": 6.342627166770399
+          },
+          "elapsed": 6.342674208804965
+        },
+        {
+          "ids": [
+            "te32",
+            "te27",
+            "te39",
+            "te40",
+            "te30"
+          ],
+          "gold": [
+            "item",
+            "shipment",
+            "account",
+            "account",
+            "item"
+          ],
+          "predicted": [
+            "item",
+            "shipment",
+            "account",
+            "account",
+            "item"
+          ],
+          "reply": {
+            "text": "1:  item\n2:  shipment\n3:  account\n4:  account\n5:  item",
+            "input_tokens": 236,
+            "output_tokens": 25,
+            "seconds": 7.075496332719922
+          },
+          "elapsed": 7.075540041085333
+        },
+        {
+          "ids": [
+            "te14",
+            "te26",
+            "te21",
+            "te23",
+            "te31"
+          ],
+          "gold": [
+            "cancel",
+            "shipment",
+            "shipment",
+            "shipment",
+            "item"
+          ],
+          "predicted": [
+            "cancel",
+            "shipment",
+            "shipment",
+            "invalid",
+            "item"
+          ],
+          "reply": {
+            "text": "1: cancel\n2: shipment\n3: shipment\n4: tracking\n5: item",
+            "input_tokens": 245,
+            "output_tokens": 20,
+            "seconds": 9.129996709059924
+          },
+          "elapsed": 9.130040375050157
+        },
+        {
+          "ids": [
+            "te42",
+            "te01",
+            "te20",
+            "te17",
+            "te44"
+          ],
+          "gold": [
+            "account",
+            "billing",
+            "shipment",
+            "cancel",
+            "account"
+          ],
+          "predicted": [
+            "invalid",
+            "invalid",
+            "invalid",
+            "invalid",
+            "invalid"
+          ],
+          "reply": {
+            "text": "1: 1: account\n2: 1: account\n3: 3: shipment\n4: 2: cancel\n5: 5: account",
+            "input_tokens": 237,
+            "output_tokens": 35,
+            "seconds": 4.968386958353221
+          },
+          "elapsed": 4.968420290853828
+        },
+        {
+          "ids": [
+            "te38",
+            "te36",
+            "te43",
+            "te03",
+            "te28"
+          ],
+          "gold": [
+            "account",
+            "item",
+            "account",
+            "billing",
+            "item"
+          ],
+          "predicted": [
+            "account",
+            "item",
+            "account",
+            "billing",
+            "item"
+          ],
+          "reply": {
+            "text": "1: account\n2: item\n3: account\n4: billing\n5: item",
+            "input_tokens": 246,
+            "output_tokens": 20,
+            "seconds": 4.64234970882535
+          },
+          "elapsed": 4.642395874951035
+        },
+        {
+          "ids": [
+            "te06",
+            "te35",
+            "te07",
+            "te09",
+            "te15"
+          ],
+          "gold": [
+            "billing",
+            "item",
+            "billing",
+            "billing",
+            "cancel"
+          ],
+          "predicted": [
+            "invalid",
+            "invalid",
+            "invalid",
+            "invalid",
+            "cancel"
+          ],
+          "reply": {
+            "text": "1: shipment: location\n2: item: product question\n3: account: profile access or login\n4: shipment: receipt\n5: cancel",
+            "input_tokens": 253,
+            "output_tokens": 32,
+            "seconds": 5.144040749873966
+          },
+          "elapsed": 5.144079667050391
+        },
+        {
+          "ids": [
+            "te16",
+            "te18",
+            "te02",
+            "te08",
+            "te41"
+          ],
+          "gold": [
+            "cancel",
+            "cancel",
+            "billing",
+            "billing",
+            "account"
+          ],
+          "predicted": [
+            "item",
+            "account",
+            "billing",
+            "shipment",
+            "account"
+          ],
+          "reply": {
+            "text": "1: item\n2: account\n3: billing\n4: shipment\n5: account",
+            "input_tokens": 229,
+            "output_tokens": 20,
+            "seconds": 8.642461291048676
+          },
+          "elapsed": 8.642505708150566
+        }
+      ]
+    },
+    "gepa_0.5B": {
+      "summary": {
+        "requests": 45,
+        "n": 45,
+        "correct": 24,
+        "accuracy": 0.5333333333333333,
+        "macro_f1": 0.5176541353383459,
+        "invalid": 2,
+        "input_tokens": 10575,
+        "output_tokens": 94,
+        "total_seconds": 36.61259366571903,
+        "median_request_seconds": 0.8510360000655055,
+        "p95_request_seconds": 1.0144311002455653,
+        "seconds_per_label": 0.8136131925715341
+      },
+      "requests": [
+        {
+          "ids": [
+            "te19"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 238,
+            "output_tokens": 2,
+            "seconds": 0.9237578753381968
+          },
+          "elapsed": 0.9237866657786071
+        },
+        {
+          "ids": [
+            "te22"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 235,
+            "output_tokens": 2,
+            "seconds": 0.9277439578436315
+          },
+          "elapsed": 0.9277727911248803
+        },
+        {
+          "ids": [
+            "te37"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 236,
+            "output_tokens": 2,
+            "seconds": 0.9835674581117928
+          },
+          "elapsed": 0.9835968329571187
+        },
+        {
+          "ids": [
+            "te11"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 239,
+            "output_tokens": 2,
+            "seconds": 0.9434542083181441
+          },
+          "elapsed": 0.9434818332083523
+        },
+        {
+          "ids": [
+            "te24"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 236,
+            "output_tokens": 2,
+            "seconds": 0.9534187912940979
+          },
+          "elapsed": 0.9534718748182058
+        },
+        {
+          "ids": [
+            "te10"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 235,
+            "output_tokens": 2,
+            "seconds": 0.915365916211158
+          },
+          "elapsed": 0.915396542288363
+        },
+        {
+          "ids": [
+            "te29"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 234,
+            "output_tokens": 2,
+            "seconds": 0.9140782919712365
+          },
+          "elapsed": 0.9141105418093503
+        },
+        {
+          "ids": [
+            "te33"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 236,
+            "output_tokens": 2,
+            "seconds": 0.8859940422698855
+          },
+          "elapsed": 0.8860255000181496
+        },
+        {
+          "ids": [
+            "te13"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 232,
+            "output_tokens": 2,
+            "seconds": 0.9516628747805953
+          },
+          "elapsed": 0.951692792121321
+        },
+        {
+          "ids": [
+            "te04"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 239,
+            "output_tokens": 2,
+            "seconds": 0.917159833945334
+          },
+          "elapsed": 0.9171873750165105
+        },
+        {
+          "ids": [
+            "te34"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 233,
+            "output_tokens": 2,
+            "seconds": 0.8934008749201894
+          },
+          "elapsed": 0.8934302078559995
+        },
+        {
+          "ids": [
+            "te05"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 229,
+            "output_tokens": 2,
+            "seconds": 0.8925512917339802
+          },
+          "elapsed": 0.8925776667892933
+        },
+        {
+          "ids": [
+            "te45"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 240,
+            "output_tokens": 2,
+            "seconds": 0.9592275838367641
+          },
+          "elapsed": 0.9592543747276068
+        },
+        {
+          "ids": [
+            "te25"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 230,
+            "output_tokens": 2,
+            "seconds": 0.8791202078573406
+          },
+          "elapsed": 0.8791502919048071
+        },
+        {
+          "ids": [
+            "te12"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 233,
+            "output_tokens": 2,
+            "seconds": 0.9047271246090531
+          },
+          "elapsed": 0.9047540416941047
+        },
+        {
+          "ids": [
+            "te32"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 239,
+            "output_tokens": 2,
+            "seconds": 0.8646544166840613
+          },
+          "elapsed": 0.8646879582665861
+        },
+        {
+          "ids": [
+            "te27"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 235,
+            "output_tokens": 2,
+            "seconds": 0.8510000826790929
+          },
+          "elapsed": 0.8510360000655055
+        },
+        {
+          "ids": [
+            "te39"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 228,
+            "output_tokens": 2,
+            "seconds": 0.934218083973974
+          },
+          "elapsed": 0.9342459579929709
+        },
+        {
+          "ids": [
+            "te40"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 234,
+            "output_tokens": 2,
+            "seconds": 0.9341384996660054
+          },
+          "elapsed": 0.9341660002246499
+        },
+        {
+          "ids": [
+            "te30"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "128 ГБ",
+            "input_tokens": 234,
+            "output_tokens": 6,
+            "seconds": 1.3237888752482831
+          },
+          "elapsed": 1.323821541853249
+        },
+        {
+          "ids": [
+            "te14"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 234,
+            "output_tokens": 2,
+            "seconds": 1.041319333948195
+          },
+          "elapsed": 1.0413560420274734
+        },
+        {
+          "ids": [
+            "te26"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 239,
+            "output_tokens": 2,
+            "seconds": 1.0221084170043468
+          },
+          "elapsed": 1.0221396670676768
+        },
+        {
+          "ids": [
+            "te21"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 242,
+            "output_tokens": 2,
+            "seconds": 0.9799505830742419
+          },
+          "elapsed": 0.9799805828370154
+        },
+        {
+          "ids": [
+            "te23"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 230,
+            "output_tokens": 2,
+            "seconds": 0.8504516663961112
+          },
+          "elapsed": 0.8504755832254887
+        },
+        {
+          "ids": [
+            "te31"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 233,
+            "output_tokens": 2,
+            "seconds": 0.802133500110358
+          },
+          "elapsed": 0.8021726249717176
+        },
+        {
+          "ids": [
+            "te42"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 231,
+            "output_tokens": 2,
+            "seconds": 0.7801573751494288
+          },
+          "elapsed": 0.7801827499642968
+        },
+        {
+          "ids": [
+            "te01"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 237,
+            "output_tokens": 2,
+            "seconds": 0.6983669172041118
+          },
+          "elapsed": 0.6983937090262771
+        },
+        {
+          "ids": [
+            "te20"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 233,
+            "output_tokens": 2,
+            "seconds": 0.7169426251202822
+          },
+          "elapsed": 0.7169693340547383
+        },
+        {
+          "ids": [
+            "te17"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 235,
+            "output_tokens": 2,
+            "seconds": 0.6902338331565261
+          },
+          "elapsed": 0.6902619171887636
+        },
+        {
+          "ids": [
+            "te44"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 236,
+            "output_tokens": 2,
+            "seconds": 0.6921278331428766
+          },
+          "elapsed": 0.692154832649976
+        },
+        {
+          "ids": [
+            "te38"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 236,
+            "output_tokens": 2,
+            "seconds": 0.6531442082487047
+          },
+          "elapsed": 0.6531658750027418
+        },
+        {
+          "ids": [
+            "te36"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 241,
+            "output_tokens": 2,
+            "seconds": 0.6682668337598443
+          },
+          "elapsed": 0.6682906248606741
+        },
+        {
+          "ids": [
+            "te43"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "logout",
+            "input_tokens": 235,
+            "output_tokens": 2,
+            "seconds": 0.6347056250087917
+          },
+          "elapsed": 0.6347430408932269
+        },
+        {
+          "ids": [
+            "te03"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 236,
+            "output_tokens": 2,
+            "seconds": 0.6457223333418369
+          },
+          "elapsed": 0.6457454999908805
+        },
+        {
+          "ids": [
+            "te28"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 232,
+            "output_tokens": 2,
+            "seconds": 0.6692196251824498
+          },
+          "elapsed": 0.6692633330821991
+        },
+        {
+          "ids": [
+            "te06"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 233,
+            "output_tokens": 2,
+            "seconds": 0.630572916008532
+          },
+          "elapsed": 0.6306082089431584
+        },
+        {
+          "ids": [
+            "te35"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 239,
+            "output_tokens": 2,
+            "seconds": 0.6528002917766571
+          },
+          "elapsed": 0.6528259580954909
+        },
+        {
+          "ids": [
+            "te07"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 236,
+            "output_tokens": 2,
+            "seconds": 0.6297462498769164
+          },
+          "elapsed": 0.6297700828872621
+        },
+        {
+          "ids": [
+            "te09"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 237,
+            "output_tokens": 2,
+            "seconds": 0.6189120411872864
+          },
+          "elapsed": 0.6189377908594906
+        },
+        {
+          "ids": [
+            "te15"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 241,
+            "output_tokens": 2,
+            "seconds": 0.6409189170226455
+          },
+          "elapsed": 0.6409450420178473
+        },
+        {
+          "ids": [
+            "te16"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "cancel"
+          ],
+          "reply": {
+            "text": "cancel",
+            "input_tokens": 230,
+            "output_tokens": 2,
+            "seconds": 0.6439848328009248
+          },
+          "elapsed": 0.6440200423821807
+        },
+        {
+          "ids": [
+            "te18"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 237,
+            "output_tokens": 2,
+            "seconds": 0.6332430830225348
+          },
+          "elapsed": 0.633271333295852
+        },
+        {
+          "ids": [
+            "te02"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 230,
+            "output_tokens": 2,
+            "seconds": 0.6458957497961819
+          },
+          "elapsed": 0.6459202920086682
+        },
+        {
+          "ids": [
+            "te08"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "billing"
+          ],
+          "reply": {
+            "text": "billing",
+            "input_tokens": 232,
+            "output_tokens": 2,
+            "seconds": 0.603631166741252
+          },
+          "elapsed": 0.6036556246690452
+        },
+        {
+          "ids": [
+            "te41"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "shipment"
+          ],
+          "reply": {
+            "text": "shipment",
+            "input_tokens": 235,
+            "output_tokens": 2,
+            "seconds": 0.6136753750033677
+          },
+          "elapsed": 0.6136970832012594
+        }
+      ]
+    },
+    "empty_queue_0.5B": {
+      "summary": {
+        "requests": 15,
+        "n": 15,
+        "correct": 5,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.30476190476190473,
+        "invalid": 8,
+        "input_tokens": 2012,
+        "output_tokens": 48,
+        "total_seconds": 8.993330250959843,
+        "median_request_seconds": 0.5670534172095358,
+        "p95_request_seconds": 0.7427521169185638,
+        "seconds_per_label": 0.5995553500639895
+      },
+      "requests": [
+        {
+          "ids": [
+            "te04"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "billing: refund",
+            "input_tokens": 138,
+            "output_tokens": 4,
+            "seconds": 0.4926234995946288
+          },
+          "elapsed": 0.49264587461948395
+        },
+        {
+          "ids": [
+            "te05"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "billing: payment",
+            "input_tokens": 128,
+            "output_tokens": 4,
+            "seconds": 0.50210175011307
+          },
+          "elapsed": 0.5021242499351501
+        },
+        {
+          "ids": [
+            "te01"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "shipment: delivery details",
+            "input_tokens": 136,
+            "output_tokens": 5,
+            "seconds": 0.5660727918148041
+          },
+          "elapsed": 0.5660951663739979
+        },
+        {
+          "ids": [
+            "te11"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "order rejection",
+            "input_tokens": 138,
+            "output_tokens": 3,
+            "seconds": 0.5844725826755166
+          },
+          "elapsed": 0.5844946671277285
+        },
+        {
+          "ids": [
+            "te10"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "billing: cancel",
+            "input_tokens": 134,
+            "output_tokens": 4,
+            "seconds": 0.6503254165872931
+          },
+          "elapsed": 0.6503540831618011
+        },
+        {
+          "ids": [
+            "te13"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 131,
+            "output_tokens": 2,
+            "seconds": 0.5309617910534143
+          },
+          "elapsed": 0.5309925829060376
+        },
+        {
+          "ids": [
+            "te19"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "order",
+            "input_tokens": 137,
+            "output_tokens": 2,
+            "seconds": 0.5485625420697033
+          },
+          "elapsed": 0.5485930000431836
+        },
+        {
+          "ids": [
+            "te22"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 134,
+            "output_tokens": 2,
+            "seconds": 0.4695930420421064
+          },
+          "elapsed": 0.46962975012138486
+        },
+        {
+          "ids": [
+            "te24"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "shipment: delivery details of a parcel",
+            "input_tokens": 135,
+            "output_tokens": 8,
+            "seconds": 0.7132375417277217
+          },
+          "elapsed": 0.7132602501660585
+        },
+        {
+          "ids": [
+            "te29"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 133,
+            "output_tokens": 2,
+            "seconds": 0.6595377088524401
+          },
+          "elapsed": 0.6595690827816725
+        },
+        {
+          "ids": [
+            "te33"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "item: wrong",
+            "input_tokens": 135,
+            "output_tokens": 4,
+            "seconds": 0.7378796669654548
+          },
+          "elapsed": 0.737909291870892
+        },
+        {
+          "ids": [
+            "te34"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 132,
+            "output_tokens": 2,
+            "seconds": 0.754019333049655
+          },
+          "elapsed": 0.754052042029798
+        },
+        {
+          "ids": [
+            "te37"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 0.7169155003502965
+          },
+          "elapsed": 0.7169520421884954
+        },
+        {
+          "ids": [
+            "te45"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 139,
+            "output_tokens": 2,
+            "seconds": 0.5670257909223437
+          },
+          "elapsed": 0.5670534172095358
+        },
+        {
+          "ids": [
+            "te39"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 127,
+            "output_tokens": 2,
+            "seconds": 0.49957574997097254
+          },
+          "elapsed": 0.4996047504246235
+        }
+      ]
+    },
+    "busy_queue_0.5B": {
+      "summary": {
+        "requests": 15,
+        "n": 15,
+        "correct": 5,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.30476190476190473,
+        "invalid": 8,
+        "input_tokens": 2012,
+        "output_tokens": 48,
+        "total_seconds": 26.984490205999464,
+        "median_request_seconds": 1.7157292081974447,
+        "p95_request_seconds": 2.2551976908929645,
+        "seconds_per_label": 1.7989660137332977
+      },
+      "requests": [
+        {
+          "ids": [
+            "te04"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "billing: refund",
+            "input_tokens": 138,
+            "output_tokens": 4,
+            "seconds": 0.5308864158578217
+          },
+          "elapsed": 1.4013326661661267
+        },
+        {
+          "ids": [
+            "te05"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "billing: payment",
+            "input_tokens": 128,
+            "output_tokens": 4,
+            "seconds": 0.5118151246570051
+          },
+          "elapsed": 1.4631525832228363
+        },
+        {
+          "ids": [
+            "te01"
+          ],
+          "gold": [
+            "billing"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "shipment: delivery details",
+            "input_tokens": 136,
+            "output_tokens": 5,
+            "seconds": 0.6605738331563771
+          },
+          "elapsed": 1.6665175827220082
+        },
+        {
+          "ids": [
+            "te11"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "order rejection",
+            "input_tokens": 138,
+            "output_tokens": 3,
+            "seconds": 0.5499426671303809
+          },
+          "elapsed": 1.6344037079252303
+        },
+        {
+          "ids": [
+            "te10"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "billing: cancel",
+            "input_tokens": 134,
+            "output_tokens": 4,
+            "seconds": 0.6633420842699707
+          },
+          "elapsed": 1.8998168329708278
+        },
+        {
+          "ids": [
+            "te13"
+          ],
+          "gold": [
+            "cancel"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 131,
+            "output_tokens": 2,
+            "seconds": 0.5670895832590759
+          },
+          "elapsed": 1.8363572089001536
+        },
+        {
+          "ids": [
+            "te19"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "order",
+            "input_tokens": 137,
+            "output_tokens": 2,
+            "seconds": 0.5787076246924698
+          },
+          "elapsed": 1.714827500283718
+        },
+        {
+          "ids": [
+            "te22"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 134,
+            "output_tokens": 2,
+            "seconds": 0.4622959168627858
+          },
+          "elapsed": 1.552466374821961
+        },
+        {
+          "ids": [
+            "te24"
+          ],
+          "gold": [
+            "shipment"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "shipment: delivery details of a parcel",
+            "input_tokens": 135,
+            "output_tokens": 8,
+            "seconds": 0.7508098329417408
+          },
+          "elapsed": 1.7658801670186222
+        },
+        {
+          "ids": [
+            "te29"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 133,
+            "output_tokens": 2,
+            "seconds": 0.545071333181113
+          },
+          "elapsed": 1.7157292081974447
+        },
+        {
+          "ids": [
+            "te33"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "invalid"
+          ],
+          "reply": {
+            "text": "item: wrong",
+            "input_tokens": 135,
+            "output_tokens": 4,
+            "seconds": 0.8456764169968665
+          },
+          "elapsed": 2.202224540989846
+        },
+        {
+          "ids": [
+            "te34"
+          ],
+          "gold": [
+            "item"
+          ],
+          "predicted": [
+            "item"
+          ],
+          "reply": {
+            "text": "item",
+            "input_tokens": 132,
+            "output_tokens": 2,
+            "seconds": 0.7038764166645706
+          },
+          "elapsed": 2.2753020408563316
+        },
+        {
+          "ids": [
+            "te37"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 135,
+            "output_tokens": 2,
+            "seconds": 0.7067877082154155
+          },
+          "elapsed": 2.2465815409086645
+        },
+        {
+          "ids": [
+            "te45"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 139,
+            "output_tokens": 2,
+            "seconds": 0.6327898339368403
+          },
+          "elapsed": 2.0269298339262605
+        },
+        {
+          "ids": [
+            "te39"
+          ],
+          "gold": [
+            "account"
+          ],
+          "predicted": [
+            "account"
+          ],
+          "reply": {
+            "text": "account",
+            "input_tokens": 127,
+            "output_tokens": 2,
+            "seconds": 0.4326743339188397
+          },
+          "elapsed": 1.5829684170894325
+        }
+      ]
+    }
+  },
+  "optimization": {
+    "seconds": 408.6072007496841,
+    "evaluations": 150,
+    "reflections": 7,
+    "input_tokens": 27964,
+    "output_tokens": 1345,
+    "best_instruction": "Improved instructions:\nRoute each online store support message by what the customer is asking for.\nbilling: payment, charge, receipt or an already approved refund.\ncancel: cancel an order or return an item.\nshipment: location, receipt or delivery details of a parcel.\nitem: product question, wrong, missing, incomplete or faulty item.\naccount: profile access or login, stored profile details.\n\nExamples:\n# Example 1\n## Input\nУже оплатил, но передумал. Хочу отказаться от заказа.\n\n## Prediction\ncancel\n\n## Expected label\ncancel\n\n\n\n# Example 2\n## Input\nКак сегодня узнать, во сколько приедет курьер?\n\n## Prediction\nshipment\n\n## Expected label\nshipment\n\n\n\n# Example 3\n## Input\nВ наборе не хватает кабеля из комплектации.\n\n## Prediction\nitem",
+    "dev_scores": [
+      0.3,
+      0.4,
+      0.55,
+      0.4
+    ]
+  },
+  "finished": "2026-12-09T12:56:26.502294+03:00"
+}
