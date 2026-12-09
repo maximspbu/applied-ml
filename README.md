@@ -61,13 +61,13 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Данные скачиваются в `data/` при первом запуске ноутбука и в git не попадают.
+Данные скачиваются в `data/` при первом запуске ноутбука и в git не попадают. Ноутбуки запускаются из папок заданий.
 
 Тесты запускаются из папки задания:
 
 ```bash
-cd hw2_crowd_aggregation && python -m pytest
-cd hw1_finetuning && python -m pytest
+(cd hw2_crowd_aggregation && python -m pytest)
+(cd hw1_finetuning && python -m pytest)
 ```
 
 Стиль кода (настройки в `ruff.toml`):
