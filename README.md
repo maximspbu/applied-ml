@@ -4,12 +4,12 @@
 
 | # | Задание | Папка | Ветка |
 |---|---|---|---|
-| 1 | Дообучение предобученных моделей | [`hw1_finetuning`](hw1_finetuning) | `hw1_finetuning` |
-| 2 | Агрегация асессорских оценок | [`hw2_crowd_aggregation`](hw2_crowd_aggregation) | `hw2_crowd_aggregation` |
-| 3 | Квантизация векторов | [`hw3_quantization`](hw3_quantization) | `hw3_quantization` |
-| 4 | Разметка датасета с помощью LLM | [`hw4_llm_labeling`](hw4_llm_labeling) | `hw4_llm_labeling` |
+| 1 | Дообучение предобученных моделей | [`hw1_finetuning`](https://github.com/maximspbu/applied-ml/tree/hw1_finetuning/hw1_finetuning) | `hw1_finetuning` |
+| 2 | Агрегация асессорских оценок | [`hw2_crowd_aggregation`](https://github.com/maximspbu/applied-ml/tree/hw2_crowd_aggregation/hw2_crowd_aggregation) | `hw2_crowd_aggregation` |
+| 3 | Квантизация векторов | [`hw3_quantization`](https://github.com/maximspbu/applied-ml/tree/hw3_quantization/hw3_quantization) | `hw3_quantization` |
+| 4 | Разметка датасета с помощью LLM | [`hw4_llm_labeling`](https://github.com/maximspbu/applied-ml/tree/hw4_llm_labeling/hw4_llm_labeling) | `hw4_llm_labeling` |
 
-Ссылки на файлы открываются в ветке соответствующего задания. Чтобы перейти в неё локально, выполните `git switch <ветка>`.
+Ссылки ведут в ветку соответствующего задания на GitHub. Локально выполните `git switch <ветка>`.
 
 ## ДЗ #1. Дообучение предобученных моделей
 
@@ -19,7 +19,7 @@
 - итеративную разморозку слоёв с адаптивным learning rate;
 - псевдоразметку.
 
-**Решение** — [`hw1_finetuning/hw1_finetuning.ipynb`](hw1_finetuning/hw1_finetuning.ipynb).
+**Решение** — [`hw1_finetuning/hw1_finetuning.ipynb`](https://github.com/maximspbu/applied-ml/blob/hw1_finetuning/hw1_finetuning/hw1_finetuning.ipynb).
 
 - Датасет: [EuroSAT RGB](https://github.com/phelber/EuroSAT) — 27 000 спутниковых снимков 64×64, 10 классов. В эксперименте часть обучающих снимков считается неразмеченной для проверки псевдоразметки.
 - Архитектуры (`timm`): свёрточная ConvNeXt V2 Atto и трансформер ViT-Tiny/16.
@@ -32,7 +32,7 @@
 
 **Условие.** Сгенерировать или найти датасет асессорских оценок. Посчитать по нему статистики и описать, почему они похожи на реальные данные. Применить Majority Vote, Weighted Majority Vote и Dawid-Skene, замерить качество, сделать выводы.
 
-**Решение** — [`hw2_crowd_aggregation/hw2_crowd_aggregation.ipynb`](hw2_crowd_aggregation/hw2_crowd_aggregation.ipynb).
+**Решение** — [`hw2_crowd_aggregation/hw2_crowd_aggregation.ipynb`](https://github.com/maximspbu/applied-ml/blob/hw2_crowd_aggregation/hw2_crowd_aggregation/hw2_crowd_aggregation.ipynb).
 
 - Генератор краудсорсингового проекта (оценка релевантности 1–5): типы исполнителей с матрицами ошибок, сложность заданий с коррелированными ошибками, лог-нормальная активность, динамическое перекрытие, контрольные задания.
 - Статистики синтетики сравниваются с реальным датасетом [Toloka Relevance-5](https://github.com/Toloka/crowd-kit) (1,1 млн оценок).
@@ -43,13 +43,13 @@
 
 Взять случайные векторы, эмбеддинги текстов с выраженными тематическими группами и случайные центры кластеров с шумом. Для каждого набора применить Product, Additive и Tree Quantization. Сравнить ошибки восстановления и сделать выводы.
 
-Решение в [`hw3_quantization/hw3_quantization.ipynb`](hw3_quantization/hw3_quantization.ipynb). Материалы [Product Quantization](https://inria.hal.science/inria-00514462), [Additive Quantization](https://openaccess.thecvf.com/content_cvpr_2014/papers/Babenko_Additive_Quantization_for_2014_CVPR_paper.pdf) и [Tree Quantization](https://openaccess.thecvf.com/content_cvpr_2015/papers/Babenko_Tree_Quantization_for_2015_CVPR_paper.pdf).
+Решение в [`hw3_quantization/hw3_quantization.ipynb`](https://github.com/maximspbu/applied-ml/blob/hw3_quantization/hw3_quantization/hw3_quantization.ipynb). Материалы [Product Quantization](https://inria.hal.science/inria-00514462), [Additive Quantization](https://openaccess.thecvf.com/content_cvpr_2014/papers/Babenko_Additive_Quantization_for_2014_CVPR_paper.pdf) и [Tree Quantization](https://openaccess.thecvf.com/content_cvpr_2015/papers/Babenko_Tree_Quantization_for_2015_CVPR_paper.pdf).
 
 ## ДЗ #4. Разметка датасета с помощью LLM
 
 Выбрать задачу разметки и собрать небольшой вручную размеченный бенчмарк. Сравнить влияние английского запроса, обвязок вроде Ponytail, времени суток и нагрузки на сервер, выбора модели по цене и качеству и автотюнинга GEPA. Для каждого варианта измерить качество, время и токены. За дополнительные подходы предусмотрены бонусные баллы.
 
-Решение и инструкция запуска в [`hw4_llm_labeling/README.md`](hw4_llm_labeling/README.md).
+Решение и инструкция запуска в [`hw4_llm_labeling/README.md`](https://github.com/maximspbu/applied-ml/blob/hw4_llm_labeling/hw4_llm_labeling/README.md).
 
 ## Запуск
 
